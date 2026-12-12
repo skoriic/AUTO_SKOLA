@@ -1,0 +1,203 @@
+* {margin: 0;  padding: 0; font-family: "Roboto", sans-serif; 
+}body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+.hero-section, .kateg-hero, .onama-hero {
+    min-height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;}
+.hero-section {
+    background-image: url(../img/poy.jpg);
+    flex-direction: column;}
+.kateg-hero, .onama-hero { background-image: url(../img/s3.webp); }
+h1 {
+    color: white;
+    font-size: 48px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,.5);
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+    border: 1px solid rgba(255,255,255,.5);
+    background-color: rgba(255,255,255,.2);
+    backdrop-filter: blur(2px);
+    border-radius: 15px;
+    margin: 15px;
+    margin-top: 100px;}
+h1, p.slogan, p, a.call-to-action {
+    animation: mojaAnim 1s ease;}
+@keyframes mojaAnim {
+    from {opacity: 0;  transform: translateY(-20px);} 
+        to { opacity: 1;   transform: translateY(0);}}
+p.slogan {
+    margin: 15px;
+    color: white;
+    font-size: 38px;
+    font-weight: bolder;
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: 3px solid rgba(255,255,255,.5);
+    background-color: rgba(255,255,255,.2);
+    backdrop-filter: blur(2px);
+    border-radius: 15px;}
+a.call-to-action {
+    padding: 15px 30px;
+    background-color: rgb(79,238,79);
+    text-decoration: none;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;}
+a.call-to-action:hover {
+    background-color: rgb(118,184,255);}
+.phone-icon { height: 30px; width: 30px; margin-right: 10px; }
+nav {
+    background-color: white;
+    box-shadow: 3px 3px 5px rgba(0,0,0,.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 2;}
+nav ul {
+    display: flex;
+    align-items: center;}
+nav ul li {
+    margin: 0 10px;
+    overflow: hidden;}
+nav ul li a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    padding: 10px 20px;}
+nav ul li a:hover { background-color: #f44336; }
+nav ul li.logo { display: flex; align-items: center; }
+nav .logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    margin-right: auto;}
+.logonav {
+    width: 65px;}
+ul li.phone {
+    display: flex;
+    align-items: center;
+    margin-right: auto;
+    padding-left: 20px;}
+ul li.phone a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;}
+.onama-vozila { padding: 70px 8%; text-align: center;}
+.onama-vozila p { font-size: 19px; line-height: 1.7; margin: 0 auto 40px; }
+.vozila-container { display: flex; justify-content: center; align-items: stretch; gap: 25px; flex-wrap: wrap; }
+.vozilo { background: white; flex: 1 1 250px; max-width: 350px; border: 2px solid salmon; padding: 30px 20px; border-radius: 10px; transition: transform 0.5s ease, box-shadow 0.5s ease; }
+.vozilo:hover { transform: translateY(-8px); box-shadow: 10px 8px 18px rgba(0,0,0,0.2); }
+.vozilo h3 { color: #683895; font-size: 24px; margin-bottom: 15px; }
+.vozilo p { font-size: 17px; line-height: 1.6; }
+#menu { display: none; }
+.sidebar, .menu-button { display: none; }
+@media (max-width: 870px) {
+    .hideOnMobile { display: none; } .menu-button { display: block; }
+   .sidebar {
+        display: flex; flex-direction: column;
+        position: fixed; right: -100%; width: 200px;
+        height: 100%; align-items: flex-start;
+        background: white; transition: right 0.4s ease; } #menu:checked ~ .sidebar { right: 0; }
+    .sidebar li { padding: 15px; border-bottom: 1px solid #000; }
+}
+.info-container { display: flex; justify-content: center; gap: 20px; padding: 20px; }
+.info-box {max-width: 24%; height: 250px;margin: 10px;
+    border: 5px solid #ddd; border-radius: 10px; padding: 20px; animation: menjanjeBoje 3s linear infinite; transition: 1.2s;}
+@keyframes menjanjeBoje {
+    0% { border-color: #ddd; }
+    25% { border-color: #ff69b4; }
+    50% { border-color: #8a2be2; }
+    75% { border-color: #00ff7f; }
+    100% { border-color: #ddd; }
+}
+.info-icon img { width: 50px; height: 50px; }
+.info-box:hover { background-color: #683895; }
+.info-box:hover .slovauprozoru, .info-box:hover h2 { color: #fff; }
+.nastavak {text-align: center; padding-top: 100px; }
+.CENOVNIK { background-color: #f5f5f5; text-align: center; padding: 70px 12%; min-height: 600px; }
+.cenovnik-tabela th, .cenovnik-tabela td { border: 3px solid #683895; padding: 10px; }
+.cenovnik-tabela th { background: #683895; color: white; } .cenovnik-tabela table {margin: 0 auto;}
+.cenovnik-tabela tr:hover { background: orange; }
+h2 { font-size: 27px; margin: 13px 0; }
+h3 { margin-bottom: 27px; font-size: 40px; font-weight: 600; }
+h4 { color: #ddd; font-size: 47px; text-align: center; margin: 0; padding: 20px; font-style: oblique; }
+.slovauprozoru { font-size: 18px; }
+.podnaslov { font-size: 20px; text-align: center; color: #ddd; }
+.granica { background-color: #683895; height: 100px; width: 100%; }
+.dodozvole { padding: 10px 10%; background-color: #683895; text-align: center; min-height: 590px; }
+.dodozvole h2 { color: white; margin: 50px 10px 60px; }
+.koraci-container { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+.korak { background-color: white; padding: 25px; border-radius: 10px; }
+.korak h3 { margin-bottom: 10px; }
+.futer { display: flex; justify-content: space-between; background-color: #683895; flex-wrap: wrap; }
+.tekstfoot { width: 45%; display: flex; flex-direction: column; padding: 20px; }
+.label { margin-bottom: 10px; color: #FFD700; font-size: 27px; }
+.add, .brfona, .ademail { color: white; text-decoration: none; line-height: 30px; margin-bottom: 20px;  }
+.zadnjalinija {width: 100%; background-color: white; display: flex; justify-content: center; }
+.mapa { width: 700px; height: 450px; }
+.ikonicafb img {height: 50px; width: 50px; padding: 10px; }
+.onama-uvod, .onama-iskustvo{ text-align: center; padding: 70px 12%; }
+.onama-uvod{ background-color: #683895; color: white; }
+.onama-iskustvo { background-color: #f5f5f5; }
+.onama-uvod p { font-size: 19px; line-height: 1.8; margin: 20px auto; max-width: 1000px; }
+.iskustvo-container { display: flex; gap: 40px; }
+.iskustvo-tekst { flex: 1; text-align: left; }
+.iskustvo-tekst h2 { font-size: 35px; margin: 20px 0; }
+.iskustvo-tekst p { margin: 0 0 30px; font-size: 19px; line-height: 1.8; }
+.iskustvo-container img {  max-height: 400px; height: auto;}
+@media (max-width: 1346px) { .mapa { width: 500px; } }
+@media (max-width: 983px) { .mapa { width: 300px; } .logonav { margin-left: 0; } }
+@media (max-width: 1036px) {
+    .info-container { gap: 5px; }
+    p.slovauprozoru { font-size: 16px; }
+    .dodozvole { min-height: 690px; }}
+@media (max-width: 767px) {
+        .cenovnik-tabela {overflow-x: auto;}
+    .kontakt-container { flex-direction: column; }
+    .kontakt-podaci, .kontakt-forma { width: 100%; }
+    .kontakt-sekcija { padding: 100px 7% 50px; }
+    .info-container { flex-wrap: wrap; }
+    .info-box { flex: 1 1 100%; max-width: 100%; height: 215px; }
+    p.slovauprozoru { font-size: 20px; }
+    .dodozvole { min-height: 1160px; }
+    .koraci-container { grid-template-columns: 1fr; }
+    .onama-hero-tekst h1 { font-size: 2em; }
+    .onama-hero-tekst p { font-size: 1.3em; }
+    .onama-uvod, .onama-iskustvo{ padding: 50px 7%; }
+    .onama-uvod h2, .onama-iskustvo h2, .iskustvo-tekst h2 { font-size: 28px; }
+    .onama-uvod p, .iskustvo-tekst p { font-size: 17px; }
+    .iskustvo-container { flex-direction: column; }
+    .iskustvo-tekst { text-align: center; }
+    .iskustvo-container img { width: auto; max-width: 100%; max-height: 400px; }
+}
+@media (max-width: 400px) {
+    .info-box { height: 300px; }
+    .koraci-container { grid-template-columns: 1fr; width: 100%; box-sizing: border-box; }
+    .korak { box-sizing: border-box; width: 100%; }
+    .dodozvole { height: auto; padding: 20px 15px; box-sizing: border-box; max-height: 1350px; }}
+.kontakt-sekcija { background: white; padding: 100px 9% 70px; min-height: 650px; }
+.kontakt-sekcija h1 { color: #683895; text-align: center; font-size: 3em; margin: 0 0 40px; }
+.kontakt-container { display: flex; justify-content: space-between; gap: 50px; }
+.kontakt-podaci, .kontakt-forma { width: 50%; }
+.kontakt-podaci h2, .kontakt-forma h2 { color: #683895; margin-bottom: 25px; }
+.kontakt-podaci p { font-size: 18px; color: #555; line-height: 1.8; margin-bottom: 15px; }
+.kontakt-forma { border: 2px solid #683895; border-radius: 10px; padding: 25px; }
+.kontakt-forma form { display: flex; flex-direction: column; gap: 15px; }
+.kontakt-forma input, .kontakt-forma select, .kontakt-forma textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px; }
+.kontakt-forma button {
+    padding: 15px;
+    background: #683895;
+    border-radius: 5px;}
+.kontakt-forma button:hover { background: #f44336; }

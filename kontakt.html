@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Auto Škola Krug 022</title>
+    <link rel="stylesheet" href="./stil/style.css">
+    <link rel="stylesheet" href="./stil/onama.css">
+    <link rel="icon" href="./img/kruglogo.png" type="image/x-icon">
+</head>
+<body>
+<nav>
+    <input type="checkbox" id="menu">
+  <ul class="sidebar">
+         <li><a href="./index.html">POČETNA</a></li>
+          <li><a href="./onama.html">O NAMA</a></li>
+         <li><a href="./cenovnik.html">CENOVNIK</a></li>
+        <li><a href="./kontakt.html">KONTAKT</a></li>
+    </ul>
+    <ul>
+        <li class="logo"><a href="./index.html"><img class="logonav" src="./img/kruglogo.png" alt="logo"></a></li>
+        <li class="phone"><a href="tel:+381606866626"><img src="./img/fon.png" alt="phone" style="height:35px;width:35px;">0665798940</a></li>
+        <li class="hideOnMobile"><a href="./index.html">POČETNA</a></li>
+        <li class="hideOnMobile"><a href="./onama.html">O NAMA</a></li>
+        <li class="hideOnMobile"><a href="./cenovnik.html">CENOVNIK</a></li>
+        <li class="hideOnMobile"><a href="./kontakt.html">KONTAKT</a></li>
+        <li class="menu-button">
+            <label for="menu">
+                <svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#5f6368">
+                    <path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/>
+                </svg>
+            </label>
+        </li>
+    </ul>
+</nav>
+<main class="kontakt-sekcija">
+    <h1>Kontakt</h1>
+    <div class="kontakt-container">
+        <div class="kontakt-podaci">
+            <h2>Auto škola Krug 022</h2>
+            <h3>Kontakt podaci:</h3>
+            <p><strong>Adresa:</strong> Železnička 45, Ruma 22400</p>
+            <p><strong>Telefon:</strong> 060/68-66-626</p>
+            <p><strong>Radno vreme:</strong></p>
+            <p>Radnim danima: 08:00 - 15:00<br> Subotom: 08:00 - 13:00<br>Nedeljom ne radimo.</p>
+            <p><strong>Email:</strong> autoskolakrug022@gmail.com</p>
+        </div>
+        <div class="kontakt-forma">
+            <h2>Pišite nam</h2>
+            <form>
+                <input type="text" name="ime" placeholder="Unesite ime i prezime" required>
+                <input type="email" name="email" placeholder="Unesite email" required>
+                <input type="text" name="naslov" placeholder="Unesite naslov" required>
+                <label for="kategorija">Izaberite kategoriju:</label>
+                <select name="kategorija" id="kategorija" required>
+                    <option value="">Odaberite kategoriju</option>
+                    <option value="AM">AM kategorija</option>
+                    <option value="A1">A1 kategorija</option>
+                    <option value="A2">A2 kategorija</option>
+                    <option value="A">A kategorija</option>
+                    <option value="B">B kategorija</option>
+                    <option value="C">C kategorija</option>
+                </select>
+                <textarea name="poruka" placeholder="Unesite poruku" required></textarea>
+                <button type="submit">POŠALJI</button>
+            </form>
+        </div>
+    </div>
+</main>
+<footer class="futer">
+    <div class="kraj">
+        <iframe class="mapa" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2821.0234854595155!2d19.819846276249084!3d45.00414497107011!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x475bab001adad93f%3A0xcae78573f9354f8c!2sAUTO%20%C5%A0KOLA%20KRUG%20022!5e0!3m2!1ssr!2srs!4v1724015005712!5m2!1ssr!2srs" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <div class="tekstfoot">
+        <div class="adresa">
+            <h6 class="label">Adresa</h6>
+            <a href="https://www.google.com/maps/place/AUTO+%C5%A0KOLA+KRUG+022/@45.004145,19.8198463,17z/data=!4m10!1m2!2m1!1z0JDRg9GC0L4t0YjQutC-0LvQsA!3m6!1s0x475bab001adad93f:0xcae78573f9354f8c!8m2!3d45.004145!4d19.8224212!15sChPQkNGD0YLQvi3RiNC60L7Qu9CwWhUiE9Cw0YPRgtC-INGI0LrQvtC70LCSAQ5kcml2aW5nX3NjaG9vbOABAA!16s%2Fg%2F11h1lvklrh?entry=ttu" class="add">Železnička 45, Ruma 22400</a>
+        </div>
+
+        <div class="radno">
+            <h6 class="label">Radno vreme</h6>
+            <p class="add">
+                Radnim danima: 08:00 - 15:00<br>
+                Subotom: 08:00 - 13:00<br>
+                Nedeljom ne radimo.
+            </p>
+        </div>
+
+        <div class="brimail">
+            <h6 class="label">Kontakt</h6>
+            <a href="tel:+381606866626" class="brfona">Broj telefona: 060/68-66-626</a>
+            <div class="ademail"></div>
+            <a href="mailto:autoskolakrug022@gmail.com" class="ademail">Email adresa: autoskolakrug022@gmail.com</a>
+        </div>
+    </div>
+
+    <div class="zadnjalinija">
+        <a href="https://www.facebook.com/autoskolakrug022/" target="_blank" class="ikonicafb">
+            <img src="./img/fejsbuk.png" alt="Facebook">
+        </a>
+        <a href="https://www.instagram.com/auto_skola_krug022/" target="_blank" class="ikonicafb">
+            <img src="./img/iglogo.png" alt="Instagram">
+        </a>
+    </div>
+</footer>
+</body>
+</html>
